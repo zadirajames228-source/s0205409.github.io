@@ -1,33 +1,33 @@
 <!DOCTYPE html>
-<html lang=«ru»>
+<html lang="ru">
 <head>
-    <meta charset=«utf-8»>
-    <meta name=«viewport» content=«width=device-width, initial-scale=1»>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Калькулятор стоимости заказа</title>
-    <link rel=«stylesheet» href=«style.css»>
-    <script src=«calc.js» defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="calc.js" defer></script>
 </head>
 <body>
-    <main class=«calc»>
+    <main class="calc">
         <h1>Калькулятор стоимости заказа</h1>
-        <form id=«calc-form» novalidate>
-            <div class=«field»>
-                <label for=«product»>Товар</label>
-                <select id=«product» name=«product»>
-                    <option value=«1200»>Клавиатура — 1 200 ₽</option>
-                    <option value=«650»>Мышь — 650 ₽</option>
-                    <option value=«3400»>Наушники — 3 400 ₽</option>
-                    <option value=«8900»>Монитор — 8 900 ₽</option>
+        <form id="calc-form" novalidate>
+            <div class="field">
+                <label for="product">Товар</label>
+                <select id="product" name="product">
+                    <option value="1200">Клавиатура — 1 200 ₽</option>
+                    <option value="650">Мышь — 650 ₽</option>
+                    <option value="3400">Наушники — 3 400 ₽</option>
+                    <option value="8900">Монитор — 8 900 ₽</option>
                 </select>
             </div>
-            <div class=«field»>
-                <label for=«quantity»>Количество</label>
-                <input id=«quantity» name=«quantity» type=«text» inputmode=«numeric» autocomplete=«off» value=«1»>
-                <p id=«error» class=«error» role=«alert»></p>
+            <div class="field">
+                <label for="quantity">Количество</label>
+                <input id="quantity" name="quantity" type="text" inputmode="numeric" autocomplete="off" placeholder="Введите количество">
+                <p id="error" class="error" role="alert"></p>
             </div>
-            <button id=«calc-button» type=«button»>Рассчитать стоимость</button>
+            <button id="calc-button" type="button">Рассчитать стоимость</button>
         </form>
-        <p id=«result» class=«result» aria-live=«polite»></p>
+        <p id="result" class="result" aria-live="polite"></p>
     </main>
 </body>
 </html>
