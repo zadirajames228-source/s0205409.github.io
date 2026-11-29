@@ -3,7 +3,7 @@
 (function () {
 "use strict";
 
-// адрес моей формы с formcarry.com (Endpoint)
+// Вставьте сюда адрес вашей формы с formcarry.com (Endpoint)
 const FORM_URL = "https://formcarry.com/s/uMa55pVjV4s";
 const FORM_HASH = "#feedback";
 const STORAGE_KEY = "feedbackFormData";
@@ -147,7 +147,9 @@ function init() {
             closeForm();
         }
     });
-  if (event.key === "Escape" && !overlay.hidden) {
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && !overlay.hidden) {
             closeForm();
         }
     });
@@ -170,5 +172,5 @@ function init() {
 }
 
 document.addEventListener("DOMContentLoaded", init);
-
 }());
+        
