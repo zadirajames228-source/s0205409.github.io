@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Калькулятор стоимости услуги</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="calc.js" defer></script>
+</head>
+<body>
+    <main class="calc">
+        <h1>Калькулятор стоимости услуги</h1>
+        <form id="calc-form" novalidate>
+            <div class="field">
+                <label for="quantity">Количество</label>
+                <input id="quantity" name="quantity" type="text" inputmode="numeric" autocomplete="off" value="1">
+                <p id="error" class="error" role="alert"></p>
+            </div>
+
+            <fieldset class="field">
+                <legend>Тип услуги</legend>
+                <label class="choice">
+                    <input type="radio" name="service" value="consult" checked>
+                    Консультация — 500 ₽
+                </label>
+                <label class="choice">
+                    <input type="radio" name="service" value="design">
+                    Дизайн — 1 000 ₽
+                </label>
+                <label class="choice">
+                    <input type="radio" name="service" value="develop">
+                    Разработка — 2 000 ₽
+                </label>
+            </fieldset>
+
+            <div id="option-block" class="field" hidden>
+                <label for="option">Вариант исполнения</label>
+                <select id="option" name="option">
+                    <option value="0">Стандарт (+0 ₽)</option>
+                    <option value="1500">Расширенный (+1 500 ₽)</option>
+                    <option value="3000">Премиум (+3 000 ₽)</option>
+                </select>
+            </div>
+
+            <div id="extra-block" class="field" hidden>
+                <label class="choice">
+                    <input id="extra" type="checkbox" name="extra" value="1000">
+                    Срочное выполнение (+1 000 ₽)
+                </label>
+            </div>
+        </form>
+        <p id="result" class="result" aria-live="polite"></p>
+    </main>
+</body>
+</html>
