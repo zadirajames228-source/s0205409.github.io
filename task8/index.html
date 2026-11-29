@@ -1,107 +1,53 @@
 <!DOCTYPE html>
-<html lang=«ru»>
+<html lang="ru">
 <head>
-    <meta charset=«utf-8»>
-    <meta name=«viewport» content=«width=device-width, initial-scale=1»>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Обратная связь</title>
-    <link rel=«stylesheet» href=«style.css»>
-    <script src=«form.js» defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="form.js" defer></script>
 </head>
 <body>
-    <main class=«page»>
+    <main class="page">
         <h1>Обратная связь</h1>
         <p>Есть вопрос или предложение? Напишите нам.</p>
-        <button id=«open-form» class=«primary» type=«button»>Написать нам</button>
+        <button id="open-form" class="primary" type="button">Написать нам</button>
     </main>
 
-    <div id=«overlay» class=«overlay» hidden>
-        <div class=«popup» role=«dialog» aria-modal=«true» aria-labelledby=«form-title»>
-            <div class=«popup-head»>
-                <h2 id=«form-title»>Напишите нам</h2>
-                <button id=«close-form» class=«close» type=«button» aria-label=«Закрыть форму»>×</button>
+    <div id="overlay" class="overlay" hidden>
+        <div class="popup" role="dialog" aria-modal="true" aria-labelledby="form-title">
+            <div class="popup-head">
+                <h2 id="form-title">Напишите нам</h2>
+                <button id="close-form" class="close" type="button" aria-label="Закрыть форму">×</button>
             </div>
 
-            <form id=«feedback-form»>
-                <div class=«field»>
-                    <label for=«fullname»>ФИО</label>
-                    <input id=«fullname» name=«fullname» type=«text» autocomplete=«name» required>
+            <form id="feedback-form">
+                <div class="field">
+                    <label for="fullname">ФИО</label>
+                    <input id="fullname" name="fullname" type="text" autocomplete="name" required>
                 </div>
-                <div class=«field»>
-                    <label for=«email»>Email</label>
-                    <input id=«email» name=«email» type=«email» autocomplete=«email» required>
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" required>
                 </div>
-                <div class=«field»>
-                    <label for=«phone»>Телефон</label>
-                    <input id=«phone» name=«phone» type=«tel» autocomplete=«tel» pattern=«\+?[0-9]{10,15}» title=«Только цифры, можно с + в начале (от 10 до 15 цифр)» required>
+                <div class="field">
+                    <label for="phone">Телефон</label>
+                    <input id="phone" name="phone" type="tel" autocomplete="tel" pattern="\+?[0-9]{10,15}" title="Только цифры, можно с + в начале (от 10 до 15 цифр)" required>
                 </div>
-                <div class=«field»>
-                    <label for=«organization»>Организация</label>
-                    <input id=«organization» name=«organization» type=«text» autocomplete=«organization»>
+                <div class="field">
+                    <label for="organization">Организация</label>
+                    <input id="organization" name="organization" type="text" autocomplete="organization">
                 </div>
-                <div class=«field»>
-                    <label for=«message»>Сообщение</label>
-                    <textarea id=«message» name=«message» rows=«3» required></textarea>
+                <div class="field">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="3" required></textarea>
                 </div>
-                <label class=«agree»>
-                    <input id=«agree» name=«agree» type=«checkbox» value=«yes» required>
+                <label class="agree">
+                    <input id="agree" name="agree" type="checkbox" value="yes" required>
                     Согласен с политикой обработки персональных данных
                 </label>
-                <button id=«submit-button» class=«primary» type=«submit»>Отправить</button>
-                <p id=«status» class=«status» role=«status»></p>
-            </form>
-        </div>
-    </div>
-</body>
-</html><!DOCTYPE html>
-<html lang=«ru»>
-<head>
-    <meta charset=«utf-8»>
-    <meta name=«viewport» content=«width=device-width, initial-scale=1»>
-    <title>Обратная связь</title>
-    <link rel=«stylesheet» href=«style.css»>
-    <script src=«form.js» defer></script>
-</head>
-<body>
-    <main class=«page»>
-        <h1>Обратная связь</h1>
-        <p>Есть вопрос или предложение? Напишите нам.</p>
-        <button id=«open-form» class=«primary» type=«button»>Написать нам</button>
-    </main>
-
-    <div id=«overlay» class=«overlay» hidden>
-        <div class=«popup» role=«dialog» aria-modal=«true» aria-labelledby=«form-title»>
-            <div class=«popup-head»>
-                <h2 id=«form-title»>Напишите нам</h2>
-                <button id=«close-form» class=«close» type=«button» aria-label=«Закрыть форму»>×</button>
-            </div>
-
-            <form id=«feedback-form»>
-                <div class=«field»>
-                    <label for=«fullname»>ФИО</label>
-                    <input id=«fullname» name=«fullname» type=«text» autocomplete=«name» required>
-                </div>
-                <div class=«field»>
-                    <label for=«email»>Email</label>
-                    <input id=«email» name=«email» type=«email» autocomplete=«email» required>
-                </div>
-                <div class=«field»>
-                    <label for=«phone»>Телефон</label>
-                    <input id=«phone» name=«phone» type=«tel» autocomplete=«tel» pattern=«\+?[0-9]{10,15}» title=«Только цифры, можно с + в начале (от 10 до 15 цифр)» required>
-                </div>
-                <div class=«field»>
-                  <label for=«organization»>Организация</label>
-                    <input id=«organization» name=«organization» type=«text» autocomplete=«organization»>
-                </div>
-                <div class=«field»>
-                    <label for=«message»>Сообщение</label>
-                    <textarea id=«message» name=«message» rows=«3» required></textarea>
-                </div>
-                <label class=«agree»>
-                    <input id=«agree» name=«agree» type=«checkbox» value=«yes» required>
-                    Согласен с политикой обработки персональных данных
-                </label>
-                <button id=«submit-button» class=«primary» type=«submit»>Отправить</button>
-                <p id=«status» class=«status» role=«status»></p>
+                <button id="submit-button" class="primary" type="submit">Отправить</button>
+                <p id="status" class="status" role="status"></p>
             </form>
         </div>
     </div>
