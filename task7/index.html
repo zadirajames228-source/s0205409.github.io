@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея изображений</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="gallery.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <h1>Галерея изображений</h1>
+        <div class="gallery">
+            <div class="gallery-main">
+                <button id="prev" class="arrow" type="button" aria-label="Назад">
+                    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                        <path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </button>
+                <div class="viewport">
+                    <ul id="track" class="track">
+                        <li class="slide"><img src="images/1.jpg" alt="Кошка породы сиамская" width="600" height="600"></li>
+                        <li class="slide"><img src="images/2.jpg" alt="Кошка породы британская" width="600" height="600"></li>
+                        <li class="slide"><img src="images/3.jpg" alt="Кошка породы мейн-кун" width="600" height="600"></li>
+                        <li class="slide"><img src="images/4.jpg" alt="Кошка породы сфинкс" width="600" height="600"></li>
+                        <li class="slide"><img src="images/5.jpg" alt="Кошка породы рэгдолл" width="600" height="600"></li>
+                        <li class="slide"><img src="images/6.jpg" alt="Кошка породы вислоухая" width="600" height="600"></li>
+                        <li class="slide"><img src="images/7.jpg" alt="Кошка породы персидская" width="600" height="600"></li>
+                        <li class="slide"><img src="images/8.jpg" alt="Кошка породы бенгальская" width="600" height="600"></li>
+                    </ul>
+                </div>
+                <button id="next" class="arrow" type="button" aria-label="Вперёд">
+                    <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+                        <path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="pager">
+                <ul id="dots" class="dots"></ul>
+                <p id="status" class="status" aria-live="polite"></p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
